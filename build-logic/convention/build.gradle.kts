@@ -9,7 +9,6 @@ dependencies {
    compileOnly(libs.android.tools.common)
    compileOnly(libs.kotlin.gradlePlugin)
    compileOnly(libs.ksp.gradlePlugin)
-   compileOnly(libs.room.gradlePlugin)
 }
 
 gradlePlugin {
@@ -34,9 +33,9 @@ gradlePlugin {
          id = "multi.module.android.presentation.ui"
          implementationClass = "AndroidPresentationUIConventionPlugin"
       }
-      register("androidRoom") {
-         id = "multi.module.android.room"
-         implementationClass = "AndroidRoomConventionPlugin"
+      register("androidHilt") {
+         id = "multi.module.android.hilt"
+         implementationClass = "AndroidHiltConventionPlugin"
       }
       register("jvmLibrary") {
          id = "multi.module.jvm.library"

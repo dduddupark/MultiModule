@@ -25,8 +25,11 @@ enableFeaturePreview("TYPESAFE_PROJECT_ACCESSORS")
 
 rootProject.name = "MultiModuleTemplate"
 include(":app")
-include(":home:presentation")
-include(":home:data")
 include(":core:presentation:designsystem")
-include(":home:domain")
 include(":core:database")
+include(":core:domain")
+include(":core:data")
+include(":core:network")
+include(":core:model")
+
+
